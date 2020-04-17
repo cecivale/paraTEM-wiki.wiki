@@ -20,7 +20,7 @@
 
 * [UAS Estado de vuelo no deseado](UAS)
 	- [Vela](Vela)
-		- Plegada asimétrica
+		- [Plegada asimétrica](Plegada-asimétrica)
 		- Plegada frontal
 		- Parachutaje
 		- Pérdida
@@ -107,16 +107,16 @@
 			- Terreno (montaña) - volar cerca del relieve - sotaventos
 			- Obstáculos y turbulencias
 			- No aterrizaje
-			- Condiciones térmicas
+			- [Condiciones térmicas](Condiciones-térmicas)
 			- Diablillos (tolvaneras)
 			- Mala visibilidad - Vuelo con nubes
-		- Aterrizaje
+		- [Aterrizaje](Aterrizaje)
 			- Aterrizaje pequeño
-			- Obstáculos
+			- [Obstáculos](Obstáculos)
 			- Inclinado
 			- Sin información (sin manga)
 			- Condiciones térmicas
-		- Material
+		- [Material](Material)
 			- Vela vieja/mal estado
 			- Error de diseño/fabricación
 		- Otros pilotos
@@ -136,3 +136,12 @@
 		- Seguridad defensiva (checklists, protocolos)
 		- Seguridad activa-reactiva (SIV)
         - Pre-vuelo, vuelo y post-vuelo
+* [Referencias](Referencias)
+* Material adicional
+	- CIVL SafePro Para
+	- [Checklist Despegue](Checklist-despegue)
+	- [Protocolo preparación equipo](Protocolo-preparación-equipo)
+        - [Chequeo Cruzado](Chequeo-Cruzado)
+	- [Rutina ejercicios](Rutina ejercicios)
+	- [Protocolos](Protocolos)
+	- [FFVL](FFVL)
