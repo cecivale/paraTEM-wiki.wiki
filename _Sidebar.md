@@ -142,6 +142,6 @@
 	- [Checklist Despegue](Checklist-despegue)
 	- [Protocolo preparación equipo](Protocolo-preparación-equipo)
         - [Chequeo Cruzado](Chequeo-Cruzado)
-	- [Rutina ejercicios](Rutina ejercicios)
+	- [Rutina ejercicios](Rutina-ejercicios)
 	- [Protocolos](Protocolos)
 	- [FFVL](FFVL)
