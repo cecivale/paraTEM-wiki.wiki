@@ -6,9 +6,9 @@
 	- Gestión del riesgo y TEM
 
 * TEM
-	- [Modelo TEM](Modelo TEM)
-	- Componentes TEM
-	- Aplicación al parapente
+	- [Modelo TEM](Modelo-TEM)
+	- [Componentes TEM](Componentes-TEM)
+	- [Aplicación al parapente](Aplicación-al-parapente)
 
 * Resultados
 	- Regreso a vuelo seguro
@@ -18,8 +18,8 @@
 		- Accidente
 		- Recuperación tras un suceso
 
-* UAS Estado de vuelo no deseado
-	- Vela
+* [UAS Estado de vuelo no deseado](UAS)
+	- [Vela](Vela)
 		- Plegada asimétrica
 		- Plegada frontal
 		- Parachutaje
