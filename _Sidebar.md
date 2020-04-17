@@ -6,7 +6,7 @@
 	- Gestión del riesgo y TEM
 
 * TEM
-	- [Modelo TEM](TEM)
+	- [Modelo TEM]
 	- Componentes TEM
 	- Aplicación al parapente
 
