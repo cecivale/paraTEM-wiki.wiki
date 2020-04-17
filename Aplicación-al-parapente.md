@@ -1,0 +1,1 @@
+It is used in multiple countries by many airlines, aviation-related government agencies and others. It is effective for complicated operations in complex aircraft, but it applies equally well to free-flight pilots in the purest form of aviation. 
