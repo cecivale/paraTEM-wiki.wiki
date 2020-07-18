@@ -1,3 +1,6 @@
+https://www.fai.org/page/paragliding-incidents-types
+
+
 http://www.flap152.com/2015/03/tem-amenazas-y-errores-losa.html    
 
 [TEM] Amenazas y errores | LOSA
