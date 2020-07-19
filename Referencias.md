@@ -1,5 +1,5 @@
 Seven steps to dealing with fear in paragliding
-
+http://7steps2dealingwithfear.com
 https://www.theparaglider.com/podcasts/seven-steps-to-dealing-with-fear-in-paragliding-43
 
 https://www.fai.org/page/paragliding-incidents-types
