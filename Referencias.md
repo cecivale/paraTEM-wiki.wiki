@@ -1,3 +1,7 @@
+http://www.secuparapente.fr/secuparapente/secuparapente.html
+
+https://www.dg-flugzeugbau.de/en/library/safety-comes-first
+
 Seven steps to dealing with fear in paragliding
 http://7steps2dealingwithfear.com
 https://www.theparaglider.com/podcasts/seven-steps-to-dealing-with-fear-in-paragliding-43
