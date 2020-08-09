@@ -24,3 +24,5 @@ Hombros y brazos
 		○ 20 hacia arriba
 	- Sentadillas
 		
+
+Aprender a caer con impacto, evitar lesiones de vertebras (frecuentes)
